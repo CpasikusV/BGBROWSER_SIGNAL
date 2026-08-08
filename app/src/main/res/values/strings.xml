@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">BG Browser</string>
+    <string name="add_tab">Новая вкладка</string>
+    <string name="close_tab">Закрыть вкладку</string>
+    <string name="search_hint">Введите поисковый запрос или URL</string>
+    <string name="clear_session">Очистить сессию</string>
+    <string name="confirm_clear_session">Вы уверены, что хотите полностью очистить текущую сессию (вкладки, куки, кэш и историю)?</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="no_tabs">Нет открытых вкладок. Нажмите +, чтобы открыть новую.</string>
+</resources>

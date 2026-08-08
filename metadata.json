@@ -1,0 +1,6 @@
+{
+  "name": "BG Browser",
+  "description": "Легкий приватный браузер с вкладками, быстрым сбросом сессий и локальными настройками.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
